@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Sprint9koh37</string>
+
+    <string name="title">My title</string>
+    <string name="description">Description Description Description Description Description </string>
+    <string name="action">Action</string>
 </resources>

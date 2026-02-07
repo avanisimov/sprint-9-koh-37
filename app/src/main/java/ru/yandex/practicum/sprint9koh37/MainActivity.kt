@@ -1,8 +1,12 @@
 package ru.yandex.practicum.sprint9koh37
 
 import android.os.Bundle
+import android.telephony.PhoneNumberFormattingTextWatcher
+import android.text.Editable
+import android.text.TextWatcher
 import android.util.Log
 import android.widget.Button
+import android.widget.EditText
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -33,6 +37,10 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(displayCutout.left, systemBars.top, displayCutout.right, systemBars.bottom)
             insets
         }
+
+        val etPhone: EditText = findViewById(R.id.etPhone)
+
+        etPhone.addTextChangedListener(PhoneNumberFormattingTextWatcher())
 
     }
 }
